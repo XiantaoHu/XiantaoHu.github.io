@@ -2,6 +2,32 @@
 const PUBLICATIONS = {
   "conference": [
     {
+      "year": 2027,
+      "selected": true,
+      "title": "ALUT: Adaptive Alignment Learning for Unaligned RGBT Tracking.",
+      "authors": "<b>Xiantao Hu</b>, Zhiyu Pan, Hao Li, Bineng Zhong, Jun Li, Ying Tai, Jian Yang.",
+      "venue": "<i>AAAI Conference on Artificial Intelligence (AAAI), 2027.</i>",
+      "pdf": "",
+      "code": "",
+      "bibtex": "",
+      "image": "assets/papers/alut-figure2.jpg",
+      "imageFull": "assets/papers/alut-figure2.jpg",
+      "imageAlt": "Figure 2: ALUT tracker, task contribution-aware LoRA, and target-level fusion supervision"
+    },
+    {
+      "year": 2027,
+      "selected": false,
+      "title": "DPGTrack: Explicit Depth-Prior Guidance for RGB-D Tracking.",
+      "authors": "Yisong Liu, <b>Xiantao Hu</b>, Shilei Wang, Jinbo Zhang, Junlong Cheng, Min Zhu.",
+      "venue": "<i>AAAI Conference on Artificial Intelligence (AAAI), 2027.</i>",
+      "pdf": "",
+      "code": "",
+      "bibtex": "",
+      "image": "assets/papers/dpgtrack-figure2.jpg",
+      "imageFull": "assets/papers/dpgtrack-figure2.jpg",
+      "imageAlt": "Figure 2: DPGTrack pipeline with target and structure depth priors and candidate re-ranking"
+    },
+    {
       "year": 2026,
       "selected": true,
       "title": "State Evolution Awareness for Category-agnostic 3D Point Cloud Tracking.",
