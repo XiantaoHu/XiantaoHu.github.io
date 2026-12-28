@@ -147,11 +147,11 @@ const PUBLICATIONS = {
   ],
   "journal": [
     {
-      "year": 2026,
+      "year": 2027,
       "selected": true,
       "title": "Multi-Color Space Learning with a Hybrid State-Space Model for Ultra-High-Definition Image Restoration",
       "authors": "",
-      "venue": "<i>Pattern Recognition (PR), accepted December 2026.</i>",
+      "venue": "<i>Pattern Recognition (PR), 2027.</i>",
       "pdf": "",
       "code": "",
       "bibtex": "",
