@@ -149,6 +149,19 @@ const PUBLICATIONS = {
     {
       "year": 2026,
       "selected": true,
+      "title": "Multi-Color Space Learning with a Hybrid State-Space Model for Ultra-High-Definition Image Restoration",
+      "authors": "",
+      "venue": "<i>Pattern Recognition (PR), accepted December 2026.</i>",
+      "pdf": "",
+      "code": "",
+      "bibtex": "",
+      "image": "",
+      "imageFull": "",
+      "imageAlt": ""
+    },
+    {
+      "year": 2026,
+      "selected": true,
       "title": "Curriculum Adaptation for One-Stream RGB–T Tracking.",
       "authors": "<b>Xiantao Hu</b>, Fansheng Zeng, Bineng Zhong, Zhangyong Tang, Wenxuan Fang, Jun Li, Ying Tai✉, Jian Yang✉.",
       "venue": "<i>Pattern Recognition (PR), 2026.</i>",
