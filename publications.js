@@ -150,7 +150,7 @@ const PUBLICATIONS = {
       "year": 2027,
       "selected": false,
       "title": "Multi-Color Space Learning with a Hybrid State-Space Model for Ultra-High-Definition Image Restoration",
-      "authors": "Xu Zhao✉, Chen Zhao, <b>Xiantao Hu</b>, Enhao Ning, Ying Tai, Jian Yang.",
+      "authors": "Xu Zhao, Chen Zhao, <b>Xiantao Hu</b>, Enhao Ning, Ying Tai, Jian Yang.",
       "venue": "<i>Pattern Recognition (PR), 2027.</i>",
       "pdf": "",
       "code": "",
