@@ -5,7 +5,7 @@ const PUBLICATIONS = {
       "year": 2027,
       "selected": true,
       "title": "ALUT: Adaptive Alignment Learning for Unaligned RGBT Tracking.",
-      "authors": "<b>Xiantao Hu</b>, Zhiyu Pan, Hao Li, Bineng Zhong, Jun Li, Ying Tai, Jian Yang.",
+      "authors": "<b>Xiantao Hu</b>, Zhiyu Pan, Hao Li, Bineng Zhong, Jun Li, Ying Tai✉, Jian Yang✉.",
       "venue": "<i>AAAI Conference on Artificial Intelligence (AAAI), 2027.</i>",
       "pdf": "",
       "code": "",
